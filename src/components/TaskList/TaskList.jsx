@@ -4,7 +4,7 @@ import NewTask from "./NewTask";
 import CompleteTask from "./CompleteTask";
 import FailedTask from "./FailedTask";
 
-const TaskList = ({ data }) => {
+const TaskList = ({ data, setUserData, userData }) => {
   return (
     <div
       id="tasklist"
@@ -12,7 +12,7 @@ const TaskList = ({ data }) => {
     >
      {data.tasks.map((elem,idx)=>{
       if(elem.active){
-        return <AcceptTask key={idx} data={elem} />
+        return <AcceptTask key={idx} data={elem} idx={idx} setUserData={setUserData} userData={userData} employeeName={data.firstName} />
       }
       if(elem.completed){
         return <CompleteTask key={idx} data={elem} />
