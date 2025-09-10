@@ -2,7 +2,7 @@ import React from "react";
 
 const NewTask = ({data}) => {
   return (
-    <div className="flex-shrink-0 h-full w-[300px] p-5 bg-green-400 rounded-xl">
+  <div className="flex-shrink-0 h-full w-[90vw] max-w-xs sm:max-w-sm md:max-w-md lg:max-w-xs p-4 sm:p-5 bg-green-400 rounded-xl">
       <div className="flex justify-between items-center">
         <h3 className="bg-red-600 text-sm px-3 py-1 rounded  ">{data.category}</h3>
         <h4 className="text-sm">{data.date} </h4>

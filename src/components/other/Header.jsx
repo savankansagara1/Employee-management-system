@@ -21,9 +21,9 @@ const Header = (props) => {
 /*     window.location.reload()
  */  }
   return (
-     <div className='flex items-end justify-between'>
+     <div className='flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4 sm:gap-0'>
       <h1 className='text-2xl font-medium'>Hello <br /> <span className='text-3xl font-semibold'>{props.data && props.data.firstName ? props.data.firstName : "admin"} {'👋'}</span></h1>
-      <button onClick={logoutUser}className= "bg-red-600 text-lg font-medium text-white px-5 py-2 rounded-sm">Log Out</button>
+      <button onClick={logoutUser} className="bg-red-600 text-lg font-medium text-white px-5 py-2 rounded-sm w-full sm:w-auto">Log Out</button>
     </div>
   )
 }
